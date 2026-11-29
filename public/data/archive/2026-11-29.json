@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:51:30.252943Z",
+  "updated_at": "2026-11-29T18:37:13.847970Z",
   "source_count": 5,
   "digest": "",
   "items": [
@@ -199,32 +199,6 @@
       "type": "持仓变动"
     },
     {
-      "title": "Philip R. Lane: AI adoption in Europe",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-10-30T16:10:00Z",
-      "score": 5.5,
-      "summary": "欧央行官员评述欧洲AI采纳进展，涉及技术投资趋势和经济增长前景",
-      "type": "高管表态"
-    },
-    {
-      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026) (Schedule Updates)",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261030c.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-10-30T08:00:00Z",
-      "score": 5.5,
-      "summary": "日本央行2026年四季度日债买入计划更新，影响日本资产流动性",
-      "type": "政策动向"
-    },
-    {
       "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
       "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
       "institution": "BOJ",
@@ -353,32 +327,6 @@
       "score": 5.0,
       "summary": "日本央行账户余额与市场操作数据,反映日元流动性与亚太跨境资本流动变化",
       "type": "市场异动"
-    },
-    {
-      "title": "Amendment to \"Basic Principles for Disposal of ETFs and J-REITs\"",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261030a.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-10-30T05:00:00Z",
-      "score": 5.0,
-      "summary": "日本央行ETF和J-REIT处置原则修订，直接影响日股和不动产投资",
-      "type": "持仓变动"
-    },
-    {
-      "title": "(Reference) Decisions regarding a Change in the Pace of Sales of ETFs (October 2026)",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030c.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-10-30T03:02:00Z",
-      "score": 5.0,
-      "summary": "日本央行2026年10月ETF减持步伐调整，涉及日股流动性和估值",
-      "type": "持仓变动"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -628,58 +576,6 @@
       "type": "高管表态"
     },
     {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261030~e40f864093.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-10-30T14:00:00Z",
-      "score": 4.5,
-      "summary": "欧央行管理委员会决议公告，涉及利率外的政策调整",
-      "type": "政策动向"
-    },
-    {
-      "title": "Timetable and Schedule of U.S. Dollar Funds-Supplying Operations  (November 2026-March 2027)",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261030b.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-10-30T08:00:00Z",
-      "score": 4.5,
-      "summary": "日本央行美元流动性供给操作时间表，涉及汇率与跨境资本流动",
-      "type": "政策动向"
-    },
-    {
-      "title": "Outlook for Economic Activity and Prices (October 2026, The Bank's View)",
-      "url": "http://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-10-30T04:00:00Z",
-      "score": 4.5,
-      "summary": "日本央行2026年10月经济活动和物价展望，关键宏观预期指引",
-      "type": "高管表态"
-    },
-    {
-      "title": "Statement on Monetary Policy",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-10-30T04:00:00Z",
-      "score": 4.5,
-      "summary": "日本央行货币政策声明，影响全球资产配置和日元汇率",
-      "type": "政策动向"
-    },
-    {
       "title": "ECB Consumer Expectations Survey results – October 2026",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "institution": "ECB",
@@ -795,32 +691,6 @@
       "score": 4.0,
       "summary": "日本央行10月末接受抵押品范围与规模,体现央行流动性供给与风险管理政策取向",
       "type": "政策动向"
-    },
-    {
-      "title": "Results of the ECB Survey of Professional Forecasters for the fourth quarter of 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261030~e92c3c838c.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-10-30T09:00:00Z",
-      "score": 4.0,
-      "summary": "欧央行专业预测人士2026年第四季度经济前景预测",
-      "type": "市场异动"
-    },
-    {
-      "title": "(Reference) Outlook Report and Indicators Related to Underlying Inflation",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030b.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-10-30T03:02:00Z",
-      "score": 4.0,
-      "summary": "日本央行基础通胀指标和展望报告",
-      "type": "市场异动"
     },
     {
       "title": "Boris Vujčić: Interview with Kurier",
