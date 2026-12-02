@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:25:45.818615Z",
+  "updated_at": "2026-12-02T07:45:20.622435Z",
   "source_count": 5,
   "digest": "",
   "items": [
@@ -41,19 +41,6 @@
       "score": 6.5,
       "summary": "日本养老基金GPIF二季度投资业绩更新，涉及全球资产配置与亚太股债走向",
       "type": "持仓变动"
-    },
-    {
-      "title": "Outlook for Economic Activity and Prices (October 2026, full text)",
-      "url": "http://www.boj.or.jp/en/mopo/outlook/gor2610b.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-02T05:00:00Z",
-      "score": 6.5,
-      "summary": "日本央行10月经济活动与物价展望,日元政策走向将影响亚太资产配置与新兴市场资本流向",
-      "type": "政策动向"
     },
     {
       "title": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
@@ -186,19 +173,6 @@
       "type": "持仓变动"
     },
     {
-      "title": "PIF and Aramco close HUMAIN transaction to accelerate HUMAIN’s global growth",
-      "url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/",
-      "institution": "PIF",
-      "source": "Public Investment Fund (沙特PIF)",
-      "category": "sovereign",
-      "is_firsthand": true,
-      "country": "SA",
-      "published_at": "2026-11-01T16:41:42Z",
-      "score": 5.5,
-      "summary": "沙特PIF与阿美石油完成HUMAIN交易,加速全球扩张,反映主权基金科技投资布局",
-      "type": "持仓变动"
-    },
-    {
       "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
       "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
       "institution": "BOJ",
@@ -314,19 +288,6 @@
       "score": 5.0,
       "summary": "日本央行持有日本国债规模数据,反映日央行货币政策立场与日债市流动性状况",
       "type": "持仓变动"
-    },
-    {
-      "title": "Sources of Changes in Current Account Balances and Market Operations (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf10.xlsx",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-02T04:00:00Z",
-      "score": 5.0,
-      "summary": "日本央行账户余额与市场操作数据,反映日元流动性与亚太跨境资本流动变化",
-      "type": "市场异动"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
