@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:21:21.937439Z",
+  "updated_at": "2026-12-04T10:56:50.054758Z",
   "source_count": 5,
   "digest": "",
   "items": [
@@ -264,19 +264,6 @@
       "type": "政策动向"
     },
     {
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261030.xlsx",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-04T08:00:00Z",
-      "score": 5.0,
-      "summary": "日本央行持有日本国债规模数据,反映日央行货币政策立场与日债市流动性状况",
-      "type": "持仓变动"
-    },
-    {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
       "institution": "ECB",
@@ -485,32 +472,6 @@
       "type": "高管表态"
     },
     {
-      "title": "Bank of Japan Accounts (October 31)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261031.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-04T01:00:00Z",
-      "score": 4.5,
-      "summary": "日本央行10月31日财务报表,反映其资产配置和货币政策立场变化",
-      "type": "政策动向"
-    },
-    {
-      "title": "ECB wage tracker suggests slightly higher wage growth in first three quarters of 2027 compared with the full year of 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-04T00:00:00Z",
-      "score": 4.5,
-      "summary": "欧央行工资追踪数据显示2027年前三季度工资增长略高于2026年全年,反映欧元区通胀与货币政策前景",
-      "type": "政策动向"
-    },
-    {
       "title": "ECB Consumer Expectations Survey results – October 2026",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "institution": "ECB",
@@ -612,19 +573,6 @@
       "published_at": "2026-11-06T07:00:00Z",
       "score": 4.0,
       "summary": "日央行、加央行、费城联储政策对话会，央行政策协调信号",
-      "type": "政策动向"
-    },
-    {
-      "title": "Collateral Accepted by the Bank of Japan (End of  Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2610.xlsx",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-04T08:00:00Z",
-      "score": 4.0,
-      "summary": "日本央行10月末接受抵押品范围与规模,体现央行流动性供给与风险管理政策取向",
       "type": "政策动向"
     },
     {
