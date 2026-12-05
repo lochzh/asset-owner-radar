@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:22:03.399507Z",
+  "updated_at": "2026-12-05T18:42:50.074912Z",
   "source_count": 5,
   "digest": "",
   "items": [
@@ -131,19 +131,6 @@
       "published_at": "2026-11-10T23:50:00Z",
       "score": 5.5,
       "summary": "日本央行10月货币供应量数据,反映日元政策立场和区域流动性环境变化",
-      "type": "政策动向"
-    },
-    {
-      "title": "Holding the Twenty-fifth Round of the \"Bond Market Group\" Meetings",
-      "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261105.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-05T07:00:00Z",
-      "score": 5.5,
-      "summary": "日本央行召开债券市场小组会议，影响亚太固收市场和区域资本配置",
       "type": "政策动向"
     },
     {
@@ -417,32 +404,6 @@
       "published_at": "2026-11-07T14:00:00Z",
       "score": 4.5,
       "summary": "ECB主席拉加德接受日本媒体采访,涉及欧洲货币政策立场,可能影响全球资本流向和新兴市场估值",
-      "type": "高管表态"
-    },
-    {
-      "title": "Isabel Schnabel: Navigating stormy waters: reflections on monetary policy",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261105_1~5e97d9d5a0.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-05T08:00:00Z",
-      "score": 4.5,
-      "summary": "欧央行官员讨论货币政策前景，影响全球资本流向和新兴市场投资环境",
-      "type": "高管表态"
-    },
-    {
-      "title": "Piero Cipollone: Shaping the future of money",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-05T07:30:00Z",
-      "score": 4.5,
-      "summary": "欧央行官员论述未来货币制度，涉及全球金融格局和跨境投资策略",
       "type": "高管表态"
     },
     {
