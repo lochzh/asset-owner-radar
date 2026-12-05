@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:52:33.755569Z",
+  "updated_at": "2026-12-05T03:22:03.399507Z",
   "source_count": 5,
   "digest": "",
   "items": [
@@ -147,19 +147,6 @@
       "type": "政策动向"
     },
     {
-      "title": "Minutes of the Monetary Policy Meeting on September 17 and 18, 2026",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g260918.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-04T23:50:00Z",
-      "score": 5.5,
-      "summary": "日本央行货币政策会议纪要,涉及利率政策对亚太投资环境的影响",
-      "type": "政策动向"
-    },
-    {
       "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
       "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
       "institution": "BOJ",
@@ -249,19 +236,6 @@
       "score": 5.0,
       "summary": "日央行行长讲话涉及货币政策与全球经济前景，影响亚洲流动性与汇率预期",
       "type": "高管表态"
-    },
-    {
-      "title": "Sources of Changes in Current Account Balances (Projections for Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2611.xlsx",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-04T23:50:00Z",
-      "score": 5.0,
-      "summary": "日本央行经常账户变化来源预测,影响日元汇率和亚太资本流向",
-      "type": "政策动向"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
