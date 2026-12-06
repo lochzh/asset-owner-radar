@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T02:59:51.999382Z",
-  "source_count": 5,
+  "updated_at": "2026-12-06T18:37:45.664468Z",
+  "source_count": 4,
   "digest": "",
   "items": [
     {
@@ -15,19 +15,6 @@
       "score": 6.5,
       "summary": "沙特PIF获标普A+评级，稳定展望。反映主权财富基金信用状况和全球资本配置能力",
       "type": "高管表态"
-    },
-    {
-      "title": "Investment results for 2Q of fiscal 2026(update report) PDF:429KB",
-      "url": "https://www.gpif.go.jp/operation/6436gyaghliu/2026_2Q_1106_en.pdf",
-      "institution": "GPIF",
-      "source": "GPIF (日本政府养老金)",
-      "category": "pension",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-06T17:17:05.955112Z",
-      "score": 6.5,
-      "summary": "日本养老基金GPIF二季度投资业绩更新，涉及全球资产配置与亚太股债走向",
-      "type": "持仓变动"
     },
     {
       "title": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
@@ -197,19 +184,6 @@
       "score": 5.0,
       "summary": "日本央行10月市场操作,影响日元汇率及亚洲流动性环境,对区域资产配置有间接影响",
       "type": "政策动向"
-    },
-    {
-      "title": "Speech by Governor UEDA at the 2026 Michel Camdessus Central Banking Lecture, International Monetary Fund",
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261107a.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-06T16:00:00Z",
-      "score": 5.0,
-      "summary": "日央行行长讲话涉及货币政策与全球经济前景，影响亚洲流动性与汇率预期",
-      "type": "高管表态"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -482,19 +456,6 @@
       "published_at": "2026-11-08T23:50:00Z",
       "score": 4.0,
       "summary": "日本央行10月政府交易数据,显示央行政策操作方向,可能影响区域债券市场和汇率预期",
-      "type": "政策动向"
-    },
-    {
-      "title": "(IMES Newsletter) 2026 BoC - Philadelphia Fed - BOJ Joint Workshop",
-      "url": "http://www.boj.or.jp/en/about/release_2026/rel261106b.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-06T07:00:00Z",
-      "score": 4.0,
-      "summary": "日央行、加央行、费城联储政策对话会，央行政策协调信号",
       "type": "政策动向"
     },
     {
