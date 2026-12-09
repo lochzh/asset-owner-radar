@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:51:00.630212Z",
+  "updated_at": "2026-12-09T06:28:38.192415Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -173,19 +173,6 @@
       "type": "政策动向"
     },
     {
-      "title": "Market Operations by the Bank of Japan (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2610.xlsx",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-08T23:50:00Z",
-      "score": 5.0,
-      "summary": "日本央行10月市场操作,影响日元汇率及亚洲流动性环境,对区域资产配置有间接影响",
-      "type": "政策动向"
-    },
-    {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
       "institution": "ECB",
@@ -342,19 +329,6 @@
       "type": "政策动向"
     },
     {
-      "title": "Monetary Base and the Bank of Japan's Transactions (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2610.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-08T23:50:00Z",
-      "score": 4.5,
-      "summary": "日本央行10月货币基数及交易数据,反映日本宽松政策姿态,影响亚太利率环境和资本流向",
-      "type": "政策动向"
-    },
-    {
       "title": "ECB Consumer Expectations Survey results – October 2026",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "institution": "ECB",
@@ -430,19 +404,6 @@
       "published_at": "2026-11-12T01:00:00Z",
       "score": 4.0,
       "summary": "日本央行11月账户数据发布，反映其资产负债表和政策操作状况",
-      "type": "政策动向"
-    },
-    {
-      "title": "Bank of Japan's Transactions with the Government (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2610.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-08T23:50:00Z",
-      "score": 4.0,
-      "summary": "日本央行10月政府交易数据,显示央行政策操作方向,可能影响区域债券市场和汇率预期",
       "type": "政策动向"
     },
     {
