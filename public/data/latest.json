@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:28:38.192415Z",
+  "updated_at": "2026-12-10T00:42:50.544818Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -313,19 +313,6 @@
       "published_at": "2026-11-10T16:45:00Z",
       "score": 4.5,
       "summary": "欧洲央行官员阐述货币政策沟通策略与实践，涉及央行政策透明度和市场预期管理",
-      "type": "政策动向"
-    },
-    {
-      "title": "Summary of Opinions at the Monetary Policy Meeting on October 29 and 30, 2026",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-09T23:50:00Z",
-      "score": 4.5,
-      "summary": "日本央行10月货币政策会议意见摘要,涉及日元政策与亚太流动性环境,影响区域资本流向",
       "type": "政策动向"
     },
     {
