@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:11:06.234017Z",
+  "updated_at": "2026-12-11T03:10:09.802831Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -95,19 +95,6 @@
       "type": "持仓变动"
     },
     {
-      "title": "Money Stock (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/money/ms/ms2610.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-10T23:50:00Z",
-      "score": 5.5,
-      "summary": "日本央行10月货币供应量数据,反映日元政策立场和区域流动性环境变化",
-      "type": "政策动向"
-    },
-    {
       "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
       "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
       "institution": "BOJ",
@@ -158,19 +145,6 @@
       "score": 5.0,
       "summary": "日本央行官员论述日本货币资本市场转型，涉及亚太金融结构变化信号",
       "type": "高管表态"
-    },
-    {
-      "title": "Piero Cipollone: Cash and the digital euro: two sides of the same coin",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110~9422461bad.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-10T14:00:00Z",
-      "score": 5.0,
-      "summary": "欧洲央行讨论数字欧元与现金并行发展，反映全球央行数字货币战略进展与金融创新方向",
-      "type": "政策动向"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -301,19 +275,6 @@
       "score": 4.5,
       "summary": "日本央行官员演讲阐述日本经济活动、物价和货币政策立场",
       "type": "高管表态"
-    },
-    {
-      "title": "Philip R. Lane: The science and practice of monetary policy communication: the ECB experience",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110_1~9725b7aa07.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-10T16:45:00Z",
-      "score": 4.5,
-      "summary": "欧洲央行官员阐述货币政策沟通策略与实践，涉及央行政策透明度和市场预期管理",
-      "type": "政策动向"
     },
     {
       "title": "ECB Consumer Expectations Survey results – October 2026",
