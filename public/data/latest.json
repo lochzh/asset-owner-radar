@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:08:13.907147Z",
+  "updated_at": "2026-12-12T11:43:44.272752Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -80,19 +80,6 @@
       "score": 5.5,
       "summary": "欧央行官员阐述货币政策沟通实践,影响欧元走势及全球资本流向",
       "type": "高管表态"
-    },
-    {
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261110.xlsx",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-12T08:00:00Z",
-      "score": 5.5,
-      "summary": "日本央行持有日本国债规模数据,反映亚太地区流动性与政策立场",
-      "type": "持仓变动"
     },
     {
       "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
