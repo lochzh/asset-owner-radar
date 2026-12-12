@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:24:29.686731Z",
+  "updated_at": "2026-12-12T03:08:13.907147Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -264,19 +264,6 @@
       "type": "政策动向"
     },
     {
-      "title": "Speech by Board Member ASADA in Nagasaki (Economic Activity, Prices, and Monetary Policy in Japan)",
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261112a.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-12T01:30:00Z",
-      "score": 4.5,
-      "summary": "日本央行官员演讲阐述日本经济活动、物价和货币政策立场",
-      "type": "高管表态"
-    },
-    {
       "title": "ECB Consumer Expectations Survey results – October 2026",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "institution": "ECB",
@@ -340,19 +327,6 @@
       "score": 4.0,
       "summary": "欧央行官员发表欧洲制造业政策观点，涉及欧元区经济战略方向",
       "type": "高管表态"
-    },
-    {
-      "title": "Bank of Japan Accounts (November 10)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-12T01:00:00Z",
-      "score": 4.0,
-      "summary": "日本央行11月账户数据发布，反映其资产负债表和政策操作状况",
-      "type": "政策动向"
     },
     {
       "title": "Boris Vujčić: Interview with Kurier",
@@ -431,19 +405,6 @@
       "score": 3.5,
       "summary": "美联储公布2027年支付服务定价调整,涉及银行清算基础设施变化",
       "type": "政策动向"
-    },
-    {
-      "title": "Corporate Goods Price Index (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2610.pdf",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-11T23:50:00Z",
-      "score": 3.5,
-      "summary": "日本10月企业商品价格指数数据，反映日本通胀和物价动向",
-      "type": "市场异动"
     }
   ]
 }
