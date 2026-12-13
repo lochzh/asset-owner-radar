@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:55:23.929295Z",
+  "updated_at": "2026-12-13T09:27:44.413311Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -287,19 +287,6 @@
       "published_at": "2026-11-24T11:00:00Z",
       "score": 4.0,
       "summary": "ECB官员阐述中东欧经济韧性,涉及全球经济冲击应对和区域政策框架",
-      "type": "高管表态"
-    },
-    {
-      "title": "Isabel Schnabel: Made in Europe",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261113~3883f1f187.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-13T07:20:00Z",
-      "score": 4.0,
-      "summary": "欧央行官员发表欧洲制造业政策观点，涉及欧元区经济战略方向",
       "type": "高管表态"
     },
     {
