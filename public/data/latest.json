@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:42:29.082494Z",
+  "updated_at": "2026-12-16T09:43:10.006657Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -209,19 +209,6 @@
       "published_at": "2026-11-16T23:50:00Z",
       "score": 4.5,
       "summary": "日本央行发布分部门贷款和家庭贷款数据,反映日本货币政策立场和经济状况变化",
-      "type": "政策动向"
-    },
-    {
-      "title": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
-      "url": "http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-16T08:00:00Z",
-      "score": 4.5,
-      "summary": "日本央行发布经济活动和物价展望，影响亚太资本流动和日元走势",
       "type": "政策动向"
     },
     {
