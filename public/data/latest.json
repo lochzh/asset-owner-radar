@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:56:16.329682Z",
+  "updated_at": "2026-12-16T04:42:29.082494Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -119,19 +119,6 @@
       "score": 5.0,
       "summary": "美联储10月议息会议纪要,涉及货币政策立场对全球资本流向及人民币汇率的潜在影响",
       "type": "政策动向"
-    },
-    {
-      "title": "Speech by Board Member TAKATA at a Meeting Held by the Tokushima Association of Corporate Executives (Economic Activity, Prices, and Monetary Policy in Japan: Japan's Money and Capital Market Transformation -- Will a Paradigm Shift Occur?)",
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261116a.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-16T04:00:00Z",
-      "score": 5.0,
-      "summary": "日本央行官员论述日本货币资本市场转型，涉及亚太金融结构变化信号",
-      "type": "高管表态"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
