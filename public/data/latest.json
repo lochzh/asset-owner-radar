@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:50:52.822937Z",
+  "updated_at": "2026-12-17T02:03:53.544182Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -196,19 +196,6 @@
       "published_at": "2026-11-19T01:13:00Z",
       "score": 4.5,
       "summary": "日本央行货币政策报告,日元走势及亚洲流动性条件对中资机构海外配置的影响",
-      "type": "政策动向"
-    },
-    {
-      "title": "Release of Latest \"Loans and Bills Discounted by Sector\" and \"Loans to Households\" Data",
-      "url": "http://www.boj.or.jp/en/statistics/outline/notice_2026/not261117a.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-16T23:50:00Z",
-      "score": 4.5,
-      "summary": "日本央行发布分部门贷款和家庭贷款数据,反映日本货币政策立场和经济状况变化",
       "type": "政策动向"
     },
     {
