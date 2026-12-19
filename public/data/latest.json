@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:07:53.139603Z",
+  "updated_at": "2026-12-19T01:01:55.993815Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -80,19 +80,6 @@
       "score": 5.0,
       "summary": "日本央行持有的国债规模数据。反映主要央行资产配置和货币政策姿态",
       "type": "持仓变动"
-    },
-    {
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-      "institution": "Fed",
-      "source": "Federal Reserve Press Releases (美联储)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "US",
-      "published_at": "2026-11-18T19:00:00Z",
-      "score": 5.0,
-      "summary": "美联储10月议息会议纪要,涉及货币政策立场对全球资本流向及人民币汇率的潜在影响",
-      "type": "政策动向"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
