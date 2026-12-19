@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:01:55.993815Z",
+  "updated_at": "2026-12-19T15:25:49.449981Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -144,19 +144,6 @@
       "published_at": "2026-11-20T15:00:00Z",
       "score": 4.5,
       "summary": "美联储调查银行高管对准备金管理策略的看法,反映流动性政策动向",
-      "type": "政策动向"
-    },
-    {
-      "title": "Statement by Governor UEDA concerning the Bank's Semiannual Report on Currency and Monetary Control (Committee on Financial Affairs, Senate)",
-      "url": "http://www.boj.or.jp/en/mopo/diet/d_state/dst261119a.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-19T01:13:00Z",
-      "score": 4.5,
-      "summary": "日本央行货币政策报告,日元走势及亚洲流动性条件对中资机构海外配置的影响",
       "type": "政策动向"
     },
     {
