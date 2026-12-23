@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:58:23.200530Z",
+  "updated_at": "2026-12-23T17:08:25.042549Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -40,19 +40,6 @@
       "published_at": "2026-11-24T19:00:00Z",
       "score": 5.5,
       "summary": "美联储10月贴现率会议纪要,涉及货币政策立场和利率决策,影响全球资本流向包括中国",
-      "type": "政策动向"
-    },
-    {
-      "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-23T10:00:00Z",
-      "score": 5.5,
-      "summary": "ECB扩大分布式账本技术资产作为担保品范围,反映央行政策创新方向和未来资产接纳标准演变",
       "type": "政策动向"
     },
     {
@@ -119,19 +106,6 @@
       "score": 4.5,
       "summary": "日本央行资产负债表数据,反映其货币政策立场和资产配置,影响区域流动性和汇率",
       "type": "政策动向"
-    },
-    {
-      "title": "Philip R. Lane: Climate change and monetary policy",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-23T14:30:00Z",
-      "score": 4.5,
-      "summary": "ECB官员阐述气候变化与货币政策关系,影响全球资产配置和绿色投资导向",
-      "type": "高管表态"
     },
     {
       "title": "ECB Consumer Expectations Survey results – October 2026",
