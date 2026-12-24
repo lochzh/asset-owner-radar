@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:16:18.596108Z",
+  "updated_at": "2026-12-24T17:07:58.273159Z",
   "source_count": 4,
   "digest": "",
   "items": [
@@ -145,19 +145,6 @@
       "score": 4.0,
       "summary": "日本央行贷款平均利率数据,显示日本融资成本变化,对亚太资本流动有参考意义",
       "type": "市场异动"
-    },
-    {
-      "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-24T11:00:00Z",
-      "score": 4.0,
-      "summary": "ECB官员阐述中东欧经济韧性,涉及全球经济冲击应对和区域政策框架",
-      "type": "高管表态"
     },
     {
       "title": "Boris Vujčić: Interview with Kurier",
