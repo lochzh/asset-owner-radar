@@ -1,21 +1,8 @@
 {
-  "updated_at": "2026-12-25T17:09:24.001695Z",
-  "source_count": 3,
+  "updated_at": "2026-12-26T02:03:11.497068Z",
+  "source_count": 2,
   "digest": "",
   "items": [
-    {
-      "title": "PIF assigned inaugural A+ long-term credit rating from S&P with stable outlook",
-      "url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-assigned-inaugural-a-long-term-credit-rating-from-s-p-with-stable-outlook/",
-      "institution": "PIF",
-      "source": "Public Investment Fund (沙特PIF)",
-      "category": "sovereign",
-      "is_firsthand": true,
-      "country": "SA",
-      "published_at": "2026-11-25T19:50:47.419955Z",
-      "score": 6.5,
-      "summary": "沙特PIF获标普A+评级，稳定展望。反映主权财富基金信用状况和全球资本配置能力",
-      "type": "高管表态"
-    },
     {
       "title": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
       "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm",
@@ -56,19 +43,6 @@
       "type": "政策动向"
     },
     {
-      "title": "Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)",
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm",
-      "institution": "BOJ",
-      "source": "Bank of Japan (日本央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "JP",
-      "published_at": "2026-11-26T01:00:00Z",
-      "score": 4.5,
-      "summary": "日本央行董事田村关于日本经济活动、物价和货币政策的演讲",
-      "type": "高管表态"
-    },
-    {
       "title": "ECB Consumer Expectations Survey results – October 2026",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "institution": "ECB",
@@ -80,19 +54,6 @@
       "score": 4.0,
       "summary": "欧央行消费预期调查2026年10月数据,反映欧元区经济前景和货币政策方向",
       "type": "市场异动"
-    },
-    {
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "institution": "ECB",
-      "source": "European Central Bank (欧洲央行)",
-      "category": "central_bank",
-      "is_firsthand": true,
-      "country": "EU",
-      "published_at": "2026-11-25T17:30:00Z",
-      "score": 4.0,
-      "summary": "欧央行与瑞典央行就支付系统协议达成一致，涉及欧元区金融基础设施",
-      "type": "政策动向"
     },
     {
       "title": "Boris Vujčić: Interview with Kurier",

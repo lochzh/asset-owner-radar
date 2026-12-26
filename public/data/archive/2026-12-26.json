@@ -1,0 +1,72 @@
+{
+  "updated_at": "2026-12-26T02:03:11.497068Z",
+  "source_count": 2,
+  "digest": "",
+  "items": [
+    {
+      "title": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
+      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm",
+      "institution": "BOJ",
+      "source": "Bank of Japan (日本央行)",
+      "category": "central_bank",
+      "is_firsthand": true,
+      "country": "JP",
+      "published_at": "2026-11-27T01:15:00Z",
+      "score": 5.5,
+      "summary": "日本央行高管在IMF研讨会发表数字货币与支付系统演讲,涉及全球金融基础设施转变",
+      "type": "高管表态"
+    },
+    {
+      "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
+      "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
+      "institution": "BOJ",
+      "source": "Bank of Japan (日本央行)",
+      "category": "central_bank",
+      "is_firsthand": true,
+      "country": "JP",
+      "published_at": "2026-11-27T05:00:00Z",
+      "score": 5.0,
+      "summary": "日本央行评估日债市做市商业务,涉及日本债市流动性和资本配置环境",
+      "type": "政策动向"
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "institution": "ECB",
+      "source": "European Central Bank (欧洲央行)",
+      "category": "central_bank",
+      "is_firsthand": true,
+      "country": "EU",
+      "published_at": "2026-11-27T14:00:00Z",
+      "score": 4.5,
+      "summary": "欧央行治理委员会决议,涉及利率以外政策,影响欧元汇率和全球资本流向",
+      "type": "政策动向"
+    },
+    {
+      "title": "ECB Consumer Expectations Survey results – October 2026",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+      "institution": "ECB",
+      "source": "European Central Bank (欧洲央行)",
+      "category": "central_bank",
+      "is_firsthand": true,
+      "country": "EU",
+      "published_at": "2026-11-27T09:00:00Z",
+      "score": 4.0,
+      "summary": "欧央行消费预期调查2026年10月数据,反映欧元区经济前景和货币政策方向",
+      "type": "市场异动"
+    },
+    {
+      "title": "Boris Vujčić: Interview with Kurier",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "institution": "ECB",
+      "source": "European Central Bank (欧洲央行)",
+      "category": "central_bank",
+      "is_firsthand": true,
+      "country": "EU",
+      "published_at": "2026-11-28T08:00:00Z",
+      "score": 3.5,
+      "summary": "欧洲央行官员接受采访,讨论货币政策立场",
+      "type": "高管表态"
+    }
+  ]
+}
